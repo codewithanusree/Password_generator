@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form>
+        <label for="uname">Username:</label> <br> 
+        <input type="text" name="uname" class="ip"> <br> <br>
+        <label for="pw">Password:</label> <br>
+        <input type="password" name="pw" class="ip" id="pw" onclick="generate_pw()"> <br> <br>
+        <input type="checkbox" name="showpw" id="showpw" onclick="togglepassword()">
+        <label for="showpw">Show Password</label> <br> <br>
+        <button type="submit">Submit</button>
+    </form>
+    <script src="script.js"></script>
+</body>
+</html>
